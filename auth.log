@@ -1,0 +1,47 @@
+2025-04-23 08:34:27,945 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-23 08:34:57,290 - auth - WARNING - Tentative d'inscription avec un nom d'utilisateur existant: bro
+2025-04-23 08:35:07,513 - auth - WARNING - Tentative d'inscription avec un nom d'utilisateur existant: brotuifk
+2025-04-23 08:37:03,008 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-23 08:37:46,920 - auth - WARNING - Tentative d'inscription avec un nom d'utilisateur existant: oubza
+2025-04-23 08:38:01,981 - auth - WARNING - Tentative d'inscription avec un nom d'utilisateur existant: test
+2025-04-23 08:38:09,013 - auth - WARNING - Tentative d'inscription avec un nom d'utilisateur existant: test1
+2025-04-23 08:45:36,951 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-23 08:45:56,674 - auth - WARNING - DuplicateKeyError inattendue pour: loukil
+2025-04-23 08:49:26,493 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-23 08:49:57,352 - auth - WARNING - DuplicateKeyError pour: otman
+2025-04-28 09:12:59,574 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:13:07,065 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 09:19:58,751 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:20:06,142 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 09:24:16,196 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:24:37,522 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 09:37:28,521 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:37:46,244 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 09:41:43,553 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:41:54,865 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 09:44:16,714 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:50:38,987 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:50:53,988 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 09:57:17,395 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 09:57:27,496 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 10:04:30,070 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 10:04:40,405 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 10:08:28,786 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 10:08:40,024 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 10:17:21,308 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 10:17:33,611 - auth - WARNING - Tentative de connexion avec un mot de passe incorrect pour: abdo
+2025-04-28 10:17:40,251 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 10:18:16,262 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 10:18:26,174 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 10:25:39,607 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 10:25:51,386 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 10:59:09,580 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 11:01:07,197 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 11:18:23,547 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 11:25:50,176 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 11:26:52,159 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 11:27:00,495 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 11:27:03,549 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 11:27:17,236 - auth - INFO - Connexion à MongoDB établie avec succès
+2025-04-28 11:27:26,157 - auth - INFO - Connexion réussie pour: abdo
+2025-04-28 11:37:47,293 - auth - INFO - Connexion à MongoDB établie avec succès

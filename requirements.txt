@@ -1,0 +1,11 @@
+pymongo==4.6.1  # Pilote MongoDB pour Python, permet l'interaction avec la base de données MongoDB
+python-dotenv==1.0.0  # Charge les variables d'environnement depuis un fichier .env pour la configuration
+reportlab==4.0.8  # Bibliothèque pour générer des documents PDF à partir des données de tâches
+pandas==2.2.0  # Manipulation et analyse de données, utilisé pour le traitement des données de tâches
+ttkbootstrap==1.10.1  # Extension de tkinter avec des thèmes modernes inspirés de Bootstrap
+tkinter  # Bibliothèque standard pour créer des interfaces graphiques en Python (incluse dans Python)
+datetime  # Module standard pour manipuler les dates et heures (inclus dans Python)
+typing  # Module standard pour les annotations de type (inclus dans Python)
+json  # Module standard pour manipuler les données JSON (inclus dans Python)
+os  # Module standard pour interagir avec le système d'exploitation (inclus dans Python)
+traceback  # Module standard pour afficher les informations d'erreur (inclus dans Python)

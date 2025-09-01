@@ -1,0 +1,14 @@
+1--tkinter/pymongo
+2--reportlab:
+export les donnes choisis
+3--pandas:
+traite les donnes 
+4--ttkbootstrap(style bbotstrap)
+5--datetime
+6--typing:(type de donnes)
+7-os:
+gerer les dossier(add/sup/modi)
+8-traceback:
+afficher error fin kayn .
+9-datetime:
+afficher date ()

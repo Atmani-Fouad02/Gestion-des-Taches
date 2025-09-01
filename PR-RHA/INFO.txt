@@ -1,0 +1,13 @@
+1-
+AHDAF PROJET 
+*yshal tandim les taches 
+*y9dar y5adm fiha 4i afrad 
+FI1A MOSTAHDAFA 
+*ach5as li ba4in yratbo les tache dyalhom lyawmya
+MOCHKILA LI 4ADI YHALHA 
+*foda fi tandim les taches o mkyanch t9adom
+*tahsin yntajiya mn khilal tableau les taches 
+
+////
+task py:
+howa li fih code et style.

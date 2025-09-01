@@ -1,0 +1,7 @@
+{
+    "max_tasks": "50",
+    "enable_notifications": true,
+    "days_before_due": "3",
+    "auto_export": false,
+    "export_folder": "C:/Users/Lenovo/Desktop/2 annee"
+}
